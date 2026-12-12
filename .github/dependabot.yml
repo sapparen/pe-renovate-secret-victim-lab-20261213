@@ -4,4 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: daily
+    cooldown:
+      default-days: 0
     open-pull-requests-limit: 2
